@@ -95,7 +95,7 @@
 			attributes = {
 				LastSwiftUpdateCheck = 0830;
 				LastUpgradeCheck = 0830;
-				ORGANIZATIONNAME = Project Contributors;
+				ORGANIZATIONNAME = ZhiFei;
 				TargetAttributes = {
 					0B37F2511F67E83C00C5C513 = {
 						CreatedOnToolsVersion = 8.3.3;
@@ -270,7 +270,7 @@
 				DEVELOPMENT_TEAM = AYZZSQA769;
 				INFOPLIST_FILE = BackgroundTask/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.BackgroundTask;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhifei.BackgroundTask;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 3.0;
 			};
@@ -283,7 +283,7 @@
 				DEVELOPMENT_TEAM = AYZZSQA769;
 				INFOPLIST_FILE = BackgroundTask/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.BackgroundTask;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhifei.BackgroundTask;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 3.0;
 			};

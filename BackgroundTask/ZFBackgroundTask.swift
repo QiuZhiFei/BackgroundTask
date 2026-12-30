@@ -2,7 +2,7 @@
 //  ZFBackgroundTask.swift
 //  DoubanRadio
 //
-//  Created by project contributors on 2017/9/12.
+//  Created by ZhiFei on 2017/9/12.
 //  Copyright © 2017年 ZhiFei. All rights reserved.
 //
 
